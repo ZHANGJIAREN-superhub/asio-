@@ -1,0 +1,14 @@
+# Visual Studio 临时文件
+.vs/
+*.suo
+*.db
+*.opendb
+*.vcxproj.user
+
+# 编译产物
+Debug/
+Release/
+x64/
+*.exe
+*.obj
+*.pdb
